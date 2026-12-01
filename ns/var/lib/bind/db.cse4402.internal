@@ -1,0 +1,28 @@
+;
+; BIND data file for local loopback interface
+;
+$TTL 1d
+
+$ORIGIN cse4402.internal.
+
+@       IN      SOA     cse4402.internal. info.cse4402.internal. (
+                        2026120108  ;   serial
+                        12h         ;   refresh
+                        15m         ;   retry
+                        3w          ;   expire
+                        2h          ;   minimum ttl
+                        )
+
+        IN      NS      ns.cse4402.internal.
+	IN	A	192.168.2.218
+
+ns      IN      A       192.168.2.218
+
+; -- dns records
+
+
+
+$INCLUDE "/var/cache/bind/Kcse4402.internal.+013+10024.key"
+$INCLUDE "/var/cache/bind/Kcse4402.internal.+013+60874.key"
+$INCLUDE "/var/cache/bind/Kcse4402.internal.+005+14422.key"
+$INCLUDE "/var/cache/bind/Kcse4402.internal.+005+47753.key"

@@ -1,0 +1,19 @@
+; This is the state of key 47965, for cse4402.internal.
+Algorithm: 13
+Length: 256
+Lifetime: 0
+KSK: yes
+ZSK: yes
+Generated: 20261130205851 (Mon Nov 30 20:58:51 2026)
+Published: 20261130205851 (Mon Nov 30 20:58:51 2026)
+Active: 20261130205851 (Mon Nov 30 20:58:51 2026)
+PublishCDS: 20261201220351 (Tue Dec  1 22:03:51 2026)
+DNSKEYChange: 20261130205851 (Mon Nov 30 20:58:51 2026)
+ZRRSIGChange: 20261130205851 (Mon Nov 30 20:58:51 2026)
+KRRSIGChange: 20261130205851 (Mon Nov 30 20:58:51 2026)
+DSChange: 20261130205851 (Mon Nov 30 20:58:51 2026)
+DNSKEYState: rumoured
+ZRRSIGState: rumoured
+KRRSIGState: rumoured
+DSState: hidden
+GoalState: omnipresent

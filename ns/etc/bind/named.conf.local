@@ -8,7 +8,7 @@
 
 zone "cse4402.internal" IN {
 	type master;
-	file "/var/lib/bind/db.cse4402.internal.signed";
+	file "/var/lib/bind/db.cse4402.internal";
 	
 	key-directory "/var/cache/bind";
 	auto-dnssec maintain;

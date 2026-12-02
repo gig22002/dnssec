@@ -6,7 +6,7 @@ $TTL 1d
 $ORIGIN cse4402.internal.
 
 @       IN      SOA     cse4402.internal. info.cse4402.internal. (
-                        2026120108  ;   serial
+                        2026120203  ;   serial
                         12h         ;   refresh
                         15m         ;   retry
                         3w          ;   expire
@@ -15,6 +15,7 @@ $ORIGIN cse4402.internal.
 
         IN      NS      ns.cse4402.internal.
 	IN	A	192.168.2.218
+	IN	TXT	"Hello!"
 
 ns      IN      A       192.168.2.218
 

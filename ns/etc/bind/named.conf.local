@@ -8,9 +8,9 @@
 
 zone "cse4402.internal" IN {
 	type master;
-	file "/var/lib/bind/db.cse4402.internal";
+	file "/var/lib/bind/2/db.cse4402.internal.signed"; //use manually edited signed zone
 	
 	key-directory "/var/cache/bind";
-	auto-dnssec maintain;
-	inline-signing yes;
+	//auto-dnssec maintain; 
+	//inline-signing yes; //disable inline-signing to disable automatic updating and verification of zone
 };

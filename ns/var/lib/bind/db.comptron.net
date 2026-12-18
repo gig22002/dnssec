@@ -1,0 +1,28 @@
+;
+; BIND data file for local loopback interface
+;
+$TTL 1d
+
+$ORIGIN comptron.net.
+
+@       IN      SOA     comptron.net. info.comptron.net. (
+                        2026121501  ;   serial
+                        12h         ;   refresh
+                        15m         ;   retry
+                        3w          ;   expire
+                        2h          ;   minimum ttl
+                        )
+
+        IN      NS      ns1.comptron.net.
+	IN	A	192.168.2.218
+
+ns1     IN      A       192.168.2.218
+ns2	IN	A	192.168.2.221
+ns3	IN	A	192.168.2.222
+ns4	IN	A	192.168.2.223
+
+sub	IN	A	192.168.2.221
+	IN	NS	ns1
+	IN	NS	ns2
+	IN	NS	ns3
+	IN	NS	ns4

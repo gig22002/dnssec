@@ -1,0 +1,19 @@
+; This is the state of key 44384, for comptron.net.
+Algorithm: 13
+Length: 256
+Lifetime: 0
+KSK: yes
+ZSK: yes
+Generated: 20261215215849 (Tue Dec 15 21:58:49 2026)
+Published: 20261215215849 (Tue Dec 15 21:58:49 2026)
+Active: 20261215215849 (Tue Dec 15 21:58:49 2026)
+PublishCDS: 20261216230349 (Wed Dec 16 23:03:49 2026)
+DNSKEYChange: 20261216000349 (Wed Dec 16 00:03:49 2026)
+ZRRSIGChange: 20261216230349 (Wed Dec 16 23:03:49 2026)
+KRRSIGChange: 20261216000349 (Wed Dec 16 00:03:49 2026)
+DSChange: 20261216230349 (Wed Dec 16 23:03:49 2026)
+DNSKEYState: omnipresent
+ZRRSIGState: omnipresent
+KRRSIGState: omnipresent
+DSState: rumoured
+GoalState: omnipresent
